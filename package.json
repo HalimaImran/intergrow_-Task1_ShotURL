@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-useragent": "^2.2.1",
+    "geoip-lite": "^2.0.3",
+    "mongoose": "^9.7.4",
+    "nanoid": "^6.0.0",
+    "nodemailer": "^9.0.3",
+    "qrcode": "^1.5.4"
+  }
+}
